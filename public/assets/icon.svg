@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <!-- Background subtle racing radial glow -->
+    <radialGradient id="bgGlow" cx="45%" cy="40%" r="65%">
+      <stop offset="0%" stop-color="#141926" />
+      <stop offset="50%" stop-color="#0c0e14" />
+      <stop offset="100%" stop-color="#06070a" />
+    </radialGradient>
+
+    <!-- Racing Red Gradient for P -->
+    <linearGradient id="redP" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF2A4B" />
+      <stop offset="45%" stop-color="#E10600" />
+      <stop offset="100%" stop-color="#A80000" />
+    </linearGradient>
+
+    <!-- Crisp White/Silver Gradient for W -->
+    <linearGradient id="whiteW" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="55%" stop-color="#F1F5F9" />
+      <stop offset="100%" stop-color="#CBD5E1" />
+    </linearGradient>
+
+    <!-- Electric Cyan Neon Gradient for Telemetry Pulse -->
+    <linearGradient id="cyanPulse" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00C8FF" />
+      <stop offset="50%" stop-color="#00F0FF" />
+      <stop offset="100%" stop-color="#70FFFF" />
+    </linearGradient>
+
+    <!-- Ambient Red Glow filter -->
+    <filter id="neonRedGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="24" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+
+    <!-- Ambient Cyan Glow filter -->
+    <filter id="neonCyanGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="16" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+
+    <!-- Carbon Fiber pattern for full-bleed iOS square background -->
+    <pattern id="carbonGrid" width="16" height="16" patternUnits="userSpaceOnUse">
+      <rect width="16" height="16" fill="none" />
+      <path d="M0 0 L16 16 M16 0 L0 16" stroke="#ffffff" stroke-width="0.75" stroke-opacity="0.02" />
+    </pattern>
+  </defs>
+
+  <!-- 1. Apple iOS 1024x1024 Full-Bleed Solid Dark Racing Canvas (#0A0A0C) -->
+  <rect width="1024" height="1024" fill="#0A0A0C" />
+  <rect width="1024" height="1024" fill="url(#bgGlow)" />
+  <rect width="1024" height="1024" fill="url(#carbonGrid)" />
+
+  <!-- 2. Ambient Atmosphere Halos -->
+  <!-- Red apex aura behind P -->
+  <circle cx="340" cy="420" r="260" fill="#E10600" opacity="0.18" />
+  <!-- Cyan telemetry aura behind W -->
+  <circle cx="700" cy="560" r="280" fill="#00F0FF" opacity="0.12" />
+
+  <!-- 3. Monogram Group with 14-Degree Forward Racing Italic Slant -->
+  <g transform="translate(512, 512) skewX(-14) translate(-512, -512)">
+
+    <!-- P Shadow for depth -->
+    <g opacity="0.3" transform="translate(10, 16)">
+      <path d="M 185 230 L 400 230 C 465 230 495 260 495 365 C 495 470 460 500 400 500 L 295 500 L 295 794 L 185 794 Z M 295 325 L 390 325 C 420 325 435 340 435 365 C 435 400 420 415 390 415 L 295 415 Z" fill="#000000" />
+    </g>
+
+    <!-- W Shadow for depth -->
+    <g opacity="0.3" transform="translate(10, 16)">
+      <polygon points="465,230 550,794 635,794 695,440 755,794 840,794 925,230 830,230 785,620 730,280 660,280 605,620 560,230" fill="#000000" />
+    </g>
+
+    <!-- Capital "P" in Bold Racing Red -->
+    <path d="M 185 230 L 405 230 C 468 230 500 262 500 365 C 500 468 468 505 405 505 L 295 505 L 295 794 L 185 794 Z M 295 325 L 395 325 C 425 325 440 338 440 365 C 440 398 425 415 395 415 L 295 415 Z"
+          fill="url(#redP)" />
+
+    <!-- "P" Aerodynamic Chamfer Highlight on top edge -->
+    <polygon points="185,230 405,230 440,250 205,250" fill="#FF8599" opacity="0.4" />
+
+    <!-- Capital "W" in High-Contrast Crisp White/Silver -->
+    <polygon points="465,230 550,794 635,794 695,440 755,794 840,794 925,230 830,230 785,620 730,280 660,280 605,620 560,230"
+             fill="url(#whiteW)" />
+
+    <!-- "W" Right Wing Chamfer Highlight -->
+    <polygon points="830,230 925,230 900,265 820,265" fill="#FFFFFF" opacity="0.7" />
+
+    <!-- 4. Dynamic Velocity Razor Cut / Speed Slit -->
+    <!-- Slices through P stem and across W stems at an aggressive angle -->
+    <polygon points="150,622 950,568 950,598 150,652" fill="#0A0A0C" />
+
+    <!-- 5. Electric Cyan Telemetry Pulse Line (#00F0FF) -->
+    <!-- Glowing underlay for neon radiance -->
+    <path d="M 140 660 L 320 635 L 430 622 L 490 545 L 530 665 L 570 580 L 615 620 L 730 600 L 820 645 L 940 610"
+          stroke="#00F0FF" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" opacity="0.4" filter="url(#neonCyanGlow)" fill="none" />
+
+    <!-- Core Telemetry Pulse Wave -->
+    <path d="M 140 660 L 320 635 L 430 622 L 490 545 L 530 665 L 570 580 L 615 620 L 730 600 L 820 645 L 940 610"
+          stroke="url(#cyanPulse)" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+
+    <!-- Telemetry Pulse Apex Nodes -->
+    <circle cx="490" cy="545" r="8" fill="#FFFFFF" />
+    <circle cx="530" cy="665" r="7" fill="#00F0FF" />
+    <circle cx="570" cy="580" r="8" fill="#FFFFFF" />
+
+    <!-- 6. Racing Red Apex Indicator Badge on top of W -->
+    <polygon points="695,385 715,425 675,425" fill="#E10600" />
+  </g>
+
+  <!-- 7. Outer Sleek Technical Border (Subtle border for app icon previews) -->
+  <rect x="0" y="0" width="1024" height="1024" fill="none" stroke="rgba(255, 255, 255, 0.06)" stroke-width="2" />
+</svg>

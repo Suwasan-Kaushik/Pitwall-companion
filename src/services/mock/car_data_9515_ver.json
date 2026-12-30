@@ -1,0 +1,74 @@
+[
+  {
+    "brake": 0,
+    "date": "2024-05-26T16:15:33.400000+00:00",
+    "driver_number": 1,
+    "drs": 12,
+    "meeting_key": 1236,
+    "n_gear": 7,
+    "rpm": 11620,
+    "session_key": 9515,
+    "speed": 288,
+    "throttle": 100
+  },
+  {
+    "brake": 100,
+    "date": "2024-05-26T16:15:34.200000+00:00",
+    "driver_number": 1,
+    "drs": 8,
+    "meeting_key": 1236,
+    "n_gear": 3,
+    "rpm": 9350,
+    "session_key": 9515,
+    "speed": 115,
+    "throttle": 0
+  },
+  {
+    "brake": 0,
+    "date": "2024-05-26T16:15:35.800000+00:00",
+    "driver_number": 1,
+    "drs": 0,
+    "meeting_key": 1236,
+    "n_gear": 4,
+    "rpm": 10600,
+    "session_key": 9515,
+    "speed": 168,
+    "throttle": 90
+  },
+  {
+    "brake": 40,
+    "date": "2024-05-26T16:15:38.100000+00:00",
+    "driver_number": 1,
+    "drs": 0,
+    "meeting_key": 1236,
+    "n_gear": 2,
+    "rpm": 8400,
+    "session_key": 9515,
+    "speed": 82,
+    "throttle": 35
+  },
+  {
+    "brake": 0,
+    "date": "2024-05-26T16:15:41.000000+00:00",
+    "driver_number": 1,
+    "drs": 0,
+    "meeting_key": 1236,
+    "n_gear": 6,
+    "rpm": 11950,
+    "session_key": 9515,
+    "speed": 265,
+    "throttle": 100
+  },
+  {
+    "brake": 0,
+    "date": "2024-05-26T16:15:45.000000+00:00",
+    "driver_number": 1,
+    "drs": 12,
+    "meeting_key": 1236,
+    "n_gear": 7,
+    "rpm": 12300,
+    "session_key": 9515,
+    "speed": 296,
+    "throttle": 100
+  }
+]
